@@ -24,3 +24,6 @@
 [Save Actions](https://plugins.jetbrains.com/plugin/7642-save-actions)
 
 Можно настроить оптимизацию импорта или форматирование кода при сохранение файла. Например можно форматировать только тот код что был изменен, а не весь файл.
+
+[Bitrix Framework Support](https://plugins.jetbrains.com/plugin/7616-bitrix-framework-support)
+Если приходится страдать с Битриксом, то без этого ни куда.  

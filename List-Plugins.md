@@ -2,6 +2,7 @@
 
 
 [deep-assoc-completion](https://plugins.jetbrains.com/plugin/9927-deep-assoc-completion)
+
 Подсказки для массивов, на основе самих массивов или по phpdoc
 
 [Material Theme](https://github.com/equinusocio/material-theme)

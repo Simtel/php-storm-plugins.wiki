@@ -30,4 +30,9 @@
 Если приходится страдать с Битриксом, то без этого ни куда.  
 
 [Сниппеты стандартных компонент Bitrix](https://github.com/matiaspub/bxCompSnpt)
+
 Вставлять стандартные компненты с помощью ctrl+j
+
+[BITRIX IDE HELPER](https://github.com/webpractik/bitrix-idehelper)
+
+В помощь для подсказок IDE

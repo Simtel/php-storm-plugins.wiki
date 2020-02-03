@@ -29,5 +29,5 @@
 
 Если приходится страдать с Битриксом, то без этого ни куда.  
 
-[Сниппеты стандартных компонент Bitrix] (https://github.com/matiaspub/bxCompSnpt)
+[Сниппеты стандартных компонент Bitrix](https://github.com/matiaspub/bxCompSnpt)
 Вставлять стандартные компненты с помощью ctrl+j
